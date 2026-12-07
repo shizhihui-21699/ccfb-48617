@@ -1,0 +1,836 @@
+{
+  "request": "老戏迷想听花脸和青衣对唱的大戏，演三个钟头；沈玉娥老板务必上，周云樵要是感冒来不了，就别派他。",
+  "brief": {
+    "text": "老戏迷想听花脸和青衣对唱的大戏，演三个钟头；沈玉娥老板务必上，周云樵要是感冒来不了，就别派他。",
+    "preferences": {
+      "sing": 3.0,
+      "wu": 0.0,
+      "lively": 0.0,
+      "comedy": 0.0,
+      "family": 0.0,
+      "sad": 0.0
+    },
+    "budget_minutes": 180,
+    "target_count": null,
+    "tight_time": false,
+    "want_hangdang": [
+      "净",
+      "青衣"
+    ],
+    "featured_actor_ids": [
+      "C01"
+    ],
+    "absent_actor_ids": [
+      "A01"
+    ],
+    "hits": [
+      "老戏迷/戏迷/对唱 → sing=3.0",
+      "「花脸」→ 行当 净",
+      "「青衣」→ 行当 青衣",
+      "时长「三个钟头」≈ 180 分钟",
+      "点名演员: 沈玉娥(台柱/青衣)",
+      "「周云樵要是感冒来不了」→ 周云樵 今晚缺席"
+    ]
+  },
+  "start_clock": "19:00",
+  "total_minutes": 170,
+  "buffers_total": 26,
+  "end_clock": "21:50",
+  "iterations": 2,
+  "candidates": [
+    {
+      "rank": 1,
+      "id": "zuogong",
+      "name": "四郎探母·坐宫",
+      "kind": "唱功戏",
+      "minutes": 26,
+      "score": 70.0,
+      "reasons": [
+        "原话命中「对唱」",
+        "重头唱功戏(唱段分量3/3), 合老戏迷口味",
+        "含想要的行当: 青衣",
+        "点名的沈玉娥可主演铁镜公主"
+      ],
+      "selected": true
+    },
+    {
+      "rank": 2,
+      "id": "bawangbieji",
+      "name": "霸王别姬",
+      "kind": "唱功戏",
+      "minutes": 28,
+      "score": 63.0,
+      "reasons": [
+        "重头唱功戏(唱段分量3/3), 合老戏迷口味",
+        "含想要的行当: 净/青衣",
+        "点名的沈玉娥可主演虞姬"
+      ],
+      "selected": true
+    },
+    {
+      "rank": 3,
+      "id": "ergongjin",
+      "name": "二进宫",
+      "kind": "唱功戏",
+      "minutes": 26,
+      "score": 63.0,
+      "reasons": [
+        "重头唱功戏(唱段分量3/3), 合老戏迷口味",
+        "含想要的行当: 净/青衣",
+        "点名的沈玉娥可主演李艳妃"
+      ],
+      "selected": true
+    },
+    {
+      "rank": 4,
+      "id": "zhameian",
+      "name": "铡美案",
+      "kind": "唱功戏",
+      "minutes": 27,
+      "score": 63.0,
+      "reasons": [
+        "重头唱功戏(唱段分量3/3), 合老戏迷口味",
+        "含想要的行当: 净/青衣",
+        "点名的沈玉娥可主演秦香莲"
+      ],
+      "selected": false
+    },
+    {
+      "rank": 5,
+      "id": "daoyuma",
+      "name": "盗御马",
+      "kind": "文武戏",
+      "minutes": 24,
+      "score": 56.0,
+      "reasons": [
+        "原话命中「花脸」",
+        "重头唱功戏(唱段分量3/3), 合老戏迷口味",
+        "含想要的行当: 净"
+      ],
+      "selected": true
+    },
+    {
+      "rank": 6,
+      "id": "dayushajia",
+      "name": "打渔杀家",
+      "kind": "文武戏",
+      "minutes": 24,
+      "score": 54.33,
+      "reasons": [
+        "有分量唱段",
+        "含想要的行当: 净/青衣",
+        "点名的沈玉娥可主演萧桂英"
+      ],
+      "selected": true
+    },
+    {
+      "rank": 7,
+      "id": "duanqiao",
+      "name": "白蛇传·断桥",
+      "kind": "文武戏",
+      "minutes": 20,
+      "score": 54.0,
+      "reasons": [
+        "重头唱功戏(唱段分量3/3), 合老戏迷口味",
+        "含想要的行当: 青衣",
+        "点名的沈玉娥可主演白素贞"
+      ],
+      "selected": false
+    },
+    {
+      "rank": 8,
+      "id": "guifeizuijiu",
+      "name": "贵妃醉酒",
+      "kind": "唱功戏",
+      "minutes": 26,
+      "score": 54.0,
+      "reasons": [
+        "重头唱功戏(唱段分量3/3), 合老戏迷口味",
+        "含想要的行当: 青衣",
+        "点名的沈玉娥可主演杨玉环"
+      ],
+      "selected": false
+    },
+    {
+      "rank": 9,
+      "id": "suolinang",
+      "name": "锁麟囊·春秋亭",
+      "kind": "唱功戏",
+      "minutes": 20,
+      "score": 54.0,
+      "reasons": [
+        "重头唱功戏(唱段分量3/3), 合老戏迷口味",
+        "含想要的行当: 青衣",
+        "点名的沈玉娥可主演薛湘灵"
+      ],
+      "selected": false
+    },
+    {
+      "rank": 10,
+      "id": "yutangchun",
+      "name": "玉堂春·苏三起解",
+      "kind": "唱功戏",
+      "minutes": 16,
+      "score": 54.0,
+      "reasons": [
+        "重头唱功戏(唱段分量3/3), 合老戏迷口味",
+        "含想要的行当: 青衣",
+        "点名的沈玉娥可主演苏三"
+      ],
+      "selected": true
+    },
+    {
+      "rank": 11,
+      "id": "kongchengji",
+      "name": "空城计",
+      "kind": "唱功戏",
+      "minutes": 24,
+      "score": 40.0,
+      "reasons": [
+        "重头唱功戏(唱段分量3/3), 合老戏迷口味",
+        "含想要的行当: 净"
+      ],
+      "selected": false
+    },
+    {
+      "rank": 12,
+      "id": "yuanmenzhanzi",
+      "name": "辕门斩子",
+      "kind": "唱功戏",
+      "minutes": 25,
+      "score": 40.0,
+      "reasons": [
+        "重头唱功戏(唱段分量3/3), 合老戏迷口味",
+        "含想要的行当: 净"
+      ],
+      "selected": false
+    },
+    {
+      "rank": 13,
+      "id": "yuhuanghou",
+      "name": "遇皇后",
+      "kind": "唱功戏",
+      "minutes": 22,
+      "score": 40.0,
+      "reasons": [
+        "重头唱功戏(唱段分量3/3), 合老戏迷口味",
+        "含想要的行当: 净"
+      ],
+      "selected": false
+    },
+    {
+      "rank": 14,
+      "id": "zhuofangcao",
+      "name": "捉放曹",
+      "kind": "唱功戏",
+      "minutes": 20,
+      "score": 40.0,
+      "reasons": [
+        "重头唱功戏(唱段分量3/3), 合老戏迷口味",
+        "含想要的行当: 净"
+      ],
+      "selected": false
+    },
+    {
+      "rank": 15,
+      "id": "qunyinghui",
+      "name": "群英会·蒋干盗书",
+      "kind": "做功戏",
+      "minutes": 28,
+      "score": 31.33,
+      "reasons": [
+        "有分量唱段",
+        "含想要的行当: 净"
+      ],
+      "selected": false
+    },
+    {
+      "rank": 16,
+      "id": "naotiangong",
+      "name": "闹天宫",
+      "kind": "武戏",
+      "minutes": 24,
+      "score": 22.67,
+      "reasons": [
+        "含想要的行当: 净"
+      ],
+      "selected": false
+    },
+    {
+      "rank": 17,
+      "id": "tiaohuache",
+      "name": "挑滑车",
+      "kind": "武戏",
+      "minutes": 22,
+      "score": 22.67,
+      "reasons": [
+        "含想要的行当: 净"
+      ],
+      "selected": false
+    },
+    {
+      "rank": 18,
+      "id": "linchongyeben",
+      "name": "林冲夜奔",
+      "kind": "武戏",
+      "minutes": 16,
+      "score": 22.33,
+      "reasons": [
+        "有分量唱段"
+      ],
+      "selected": false
+    },
+    {
+      "rank": 19,
+      "id": "sanchakou",
+      "name": "三岔口",
+      "kind": "武戏",
+      "minutes": 18,
+      "score": 14.0,
+      "reasons": [
+        "含想要的行当: 净"
+      ],
+      "selected": false
+    },
+    {
+      "rank": 20,
+      "id": "guizhongyuan",
+      "name": "柜中缘",
+      "kind": "做功戏",
+      "minutes": 16,
+      "score": 13.67,
+      "reasons": [
+        "通用候选：做功戏，16 分钟，可作搭配"
+      ],
+      "selected": false
+    }
+  ],
+  "program": [
+    {
+      "slot": 1,
+      "position": "开锣戏",
+      "play_id": "yutangchun",
+      "name": "玉堂春·苏三起解",
+      "kind": "唱功戏",
+      "minutes": 16,
+      "start": "19:00",
+      "end": "19:16",
+      "buffer_after_minutes": 0,
+      "buffer_reasons": [],
+      "cast": [
+        {
+          "slot": 0,
+          "play_id": "yutangchun",
+          "play_name": "玉堂春·苏三起解",
+          "role_key": "susan",
+          "character": "苏三",
+          "hangdang": "青衣",
+          "makeup": "heavy",
+          "sing": 3,
+          "wu": 0,
+          "lead": true,
+          "actor_id": "C01",
+          "actor_name": "沈玉娥",
+          "actor_tier": "台柱"
+        },
+        {
+          "slot": 0,
+          "play_id": "yutangchun",
+          "play_name": "玉堂春·苏三起解",
+          "role_key": "chonggongdao",
+          "character": "崇公道",
+          "hangdang": "丑",
+          "makeup": "light",
+          "sing": 1,
+          "wu": 0,
+          "lead": false,
+          "actor_id": "H01",
+          "actor_name": "郑小毛",
+          "actor_tier": "主演"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "position": "中场第1出",
+      "play_id": "ergongjin",
+      "name": "二进宫",
+      "kind": "唱功戏",
+      "minutes": 26,
+      "start": "19:16",
+      "end": "19:42",
+      "buffer_after_minutes": 0,
+      "buffer_reasons": [],
+      "cast": [
+        {
+          "slot": 1,
+          "play_id": "ergongjin",
+          "play_name": "二进宫",
+          "role_key": "liyannfei",
+          "character": "李艳妃",
+          "hangdang": "青衣",
+          "makeup": "heavy",
+          "sing": 3,
+          "wu": 0,
+          "lead": true,
+          "actor_id": "C02",
+          "actor_name": "许艳秋",
+          "actor_tier": "主演"
+        },
+        {
+          "slot": 1,
+          "play_id": "ergongjin",
+          "play_name": "二进宫",
+          "role_key": "xuyanzhao",
+          "character": "徐延昭",
+          "hangdang": "净",
+          "makeup": "face",
+          "sing": 3,
+          "wu": 0,
+          "lead": true,
+          "actor_id": "B01",
+          "actor_name": "张铁山",
+          "actor_tier": "台柱"
+        },
+        {
+          "slot": 1,
+          "play_id": "ergongjin",
+          "play_name": "二进宫",
+          "role_key": "yangbo",
+          "character": "杨波",
+          "hangdang": "老生",
+          "makeup": "regular",
+          "sing": 3,
+          "wu": 0,
+          "lead": true,
+          "actor_id": "A02",
+          "actor_name": "李鹤鸣",
+          "actor_tier": "主演"
+        },
+        {
+          "slot": 1,
+          "play_id": "ergongjin",
+          "play_name": "二进宫",
+          "role_key": "taijian",
+          "character": "太监",
+          "hangdang": "丑",
+          "makeup": "light",
+          "sing": 0,
+          "wu": 0,
+          "lead": false,
+          "actor_id": "H02",
+          "actor_name": "马德福",
+          "actor_tier": "主演"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "position": "中场第2出",
+      "play_id": "daoyuma",
+      "name": "盗御马",
+      "kind": "文武戏",
+      "minutes": 24,
+      "start": "19:42",
+      "end": "20:06",
+      "buffer_after_minutes": 0,
+      "buffer_reasons": [],
+      "cast": [
+        {
+          "slot": 2,
+          "play_id": "daoyuma",
+          "play_name": "盗御马",
+          "role_key": "douerdun",
+          "character": "窦尔敦",
+          "hangdang": "净",
+          "makeup": "face",
+          "sing": 3,
+          "wu": 2,
+          "lead": true,
+          "actor_id": "B02",
+          "actor_name": "赵金山",
+          "actor_tier": "主演"
+        },
+        {
+          "slot": 2,
+          "play_id": "daoyuma",
+          "play_name": "盗御马",
+          "role_key": "huangtianba",
+          "character": "黄天霸",
+          "hangdang": "武生",
+          "makeup": "armor",
+          "sing": 0,
+          "wu": 2,
+          "lead": false,
+          "actor_id": "G01",
+          "actor_name": "吴啸天",
+          "actor_tier": "主演"
+        },
+        {
+          "slot": 2,
+          "play_id": "daoyuma",
+          "play_name": "盗御马",
+          "role_key": "zhuguangzu",
+          "character": "朱光祖",
+          "hangdang": "丑",
+          "makeup": "light",
+          "sing": 0,
+          "wu": 2,
+          "lead": false,
+          "actor_id": "H03",
+          "actor_name": "侯小七",
+          "actor_tier": "配角"
+        },
+        {
+          "slot": 2,
+          "play_id": "daoyuma",
+          "play_name": "盗御马",
+          "role_key": "liangjiugong",
+          "character": "梁九公",
+          "hangdang": "老生",
+          "makeup": "regular",
+          "sing": 0,
+          "wu": 0,
+          "lead": false,
+          "actor_id": "A04",
+          "actor_name": "卢文彬",
+          "actor_tier": "配角"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "position": "中场第3出",
+      "play_id": "dayushajia",
+      "name": "打渔杀家",
+      "kind": "文武戏",
+      "minutes": 24,
+      "start": "20:06",
+      "end": "20:30",
+      "buffer_after_minutes": 26,
+      "buffer_reasons": [
+        "沈玉娥 赶场: 《打渔杀家》萧桂英(重头旦妆) → 《四郎探母·坐宫》铁镜公主(重头旦妆), 需 26 分钟"
+      ],
+      "cast": [
+        {
+          "slot": 3,
+          "play_id": "dayushajia",
+          "play_name": "打渔杀家",
+          "role_key": "xiaoen",
+          "character": "萧恩",
+          "hangdang": "老生",
+          "makeup": "regular",
+          "sing": 2,
+          "wu": 2,
+          "lead": true,
+          "actor_id": "A02",
+          "actor_name": "李鹤鸣",
+          "actor_tier": "主演"
+        },
+        {
+          "slot": 3,
+          "play_id": "dayushajia",
+          "play_name": "打渔杀家",
+          "role_key": "xiaoguiying",
+          "character": "萧桂英",
+          "hangdang": "青衣",
+          "makeup": "heavy",
+          "sing": 2,
+          "wu": 1,
+          "lead": true,
+          "actor_id": "C01",
+          "actor_name": "沈玉娥",
+          "actor_tier": "台柱"
+        },
+        {
+          "slot": 3,
+          "play_id": "dayushajia",
+          "play_name": "打渔杀家",
+          "role_key": "jiaoshiye",
+          "character": "教师爷",
+          "hangdang": "丑",
+          "makeup": "light",
+          "sing": 0,
+          "wu": 2,
+          "lead": false,
+          "actor_id": "H01",
+          "actor_name": "郑小毛",
+          "actor_tier": "主演"
+        },
+        {
+          "slot": 3,
+          "play_id": "dayushajia",
+          "play_name": "打渔杀家",
+          "role_key": "nirong",
+          "character": "倪荣",
+          "hangdang": "净",
+          "makeup": "face",
+          "sing": 0,
+          "wu": 1,
+          "lead": false,
+          "actor_id": "B03",
+          "actor_name": "何大奎",
+          "actor_tier": "配角"
+        },
+        {
+          "slot": 3,
+          "play_id": "dayushajia",
+          "play_name": "打渔杀家",
+          "role_key": "dingyuanwai",
+          "character": "丁员外",
+          "hangdang": "丑",
+          "makeup": "light",
+          "sing": 0,
+          "wu": 0,
+          "lead": false,
+          "actor_id": "H02",
+          "actor_name": "马德福",
+          "actor_tier": "主演"
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "position": "压轴",
+      "play_id": "zuogong",
+      "name": "四郎探母·坐宫",
+      "kind": "唱功戏",
+      "minutes": 26,
+      "start": "20:56",
+      "end": "21:22",
+      "buffer_after_minutes": 0,
+      "buffer_reasons": [],
+      "cast": [
+        {
+          "slot": 4,
+          "play_id": "zuogong",
+          "play_name": "四郎探母·坐宫",
+          "role_key": "tiejing",
+          "character": "铁镜公主",
+          "hangdang": "青衣",
+          "makeup": "heavy",
+          "sing": 3,
+          "wu": 0,
+          "lead": true,
+          "actor_id": "C01",
+          "actor_name": "沈玉娥",
+          "actor_tier": "台柱"
+        },
+        {
+          "slot": 4,
+          "play_id": "zuogong",
+          "play_name": "四郎探母·坐宫",
+          "role_key": "yangyanhui",
+          "character": "杨延辉",
+          "hangdang": "老生",
+          "makeup": "regular",
+          "sing": 3,
+          "wu": 0,
+          "lead": true,
+          "actor_id": "A03",
+          "actor_name": "冯春生",
+          "actor_tier": "配角"
+        },
+        {
+          "slot": 4,
+          "play_id": "zuogong",
+          "play_name": "四郎探母·坐宫",
+          "role_key": "yahuan",
+          "character": "丫鬟",
+          "hangdang": "花旦",
+          "makeup": "light",
+          "sing": 1,
+          "wu": 0,
+          "lead": false,
+          "actor_id": "D01",
+          "actor_name": "林巧凤",
+          "actor_tier": "主演"
+        }
+      ]
+    },
+    {
+      "slot": 6,
+      "position": "大轴",
+      "play_id": "bawangbieji",
+      "name": "霸王别姬",
+      "kind": "唱功戏",
+      "minutes": 28,
+      "start": "21:22",
+      "end": "21:50",
+      "buffer_after_minutes": 0,
+      "buffer_reasons": [],
+      "cast": [
+        {
+          "slot": 5,
+          "play_id": "bawangbieji",
+          "play_name": "霸王别姬",
+          "role_key": "yuji",
+          "character": "虞姬",
+          "hangdang": "青衣",
+          "makeup": "heavy",
+          "sing": 3,
+          "wu": 2,
+          "lead": true,
+          "actor_id": "C02",
+          "actor_name": "许艳秋",
+          "actor_tier": "主演"
+        },
+        {
+          "slot": 5,
+          "play_id": "bawangbieji",
+          "play_name": "霸王别姬",
+          "role_key": "xiangyu",
+          "character": "项羽",
+          "hangdang": "净",
+          "makeup": "face",
+          "sing": 3,
+          "wu": 1,
+          "lead": true,
+          "actor_id": "B01",
+          "actor_name": "张铁山",
+          "actor_tier": "台柱"
+        },
+        {
+          "slot": 5,
+          "play_id": "bawangbieji",
+          "play_name": "霸王别姬",
+          "role_key": "matong",
+          "character": "马童",
+          "hangdang": "武行",
+          "makeup": "armor",
+          "sing": 0,
+          "wu": 2,
+          "lead": false,
+          "actor_id": "I02",
+          "actor_name": "罗大力",
+          "actor_tier": "配角"
+        },
+        {
+          "slot": 5,
+          "play_id": "bawangbieji",
+          "play_name": "霸王别姬",
+          "role_key": "chujun",
+          "character": "楚军兵士",
+          "hangdang": "武行",
+          "makeup": "armor",
+          "sing": 0,
+          "wu": 1,
+          "lead": false,
+          "actor_id": "I01",
+          "actor_name": "韩翠屏",
+          "actor_tier": "主演"
+        }
+      ]
+    }
+  ],
+  "transitions": [
+    {
+      "actor_id": "C01",
+      "actor_name": "沈玉娥",
+      "from_slot": 0,
+      "from_play": "玉堂春·苏三起解",
+      "from_role": "苏三",
+      "from_makeup": "heavy",
+      "to_slot": 3,
+      "to_play": "打渔杀家",
+      "to_role": "萧桂英",
+      "to_makeup": "heavy",
+      "gap_minutes": 50,
+      "required_minutes": 26
+    },
+    {
+      "actor_id": "H01",
+      "actor_name": "郑小毛",
+      "from_slot": 0,
+      "from_play": "玉堂春·苏三起解",
+      "from_role": "崇公道",
+      "from_makeup": "light",
+      "to_slot": 3,
+      "to_play": "打渔杀家",
+      "to_role": "教师爷",
+      "to_makeup": "light",
+      "gap_minutes": 50,
+      "required_minutes": 9
+    },
+    {
+      "actor_id": "A02",
+      "actor_name": "李鹤鸣",
+      "from_slot": 1,
+      "from_play": "二进宫",
+      "from_role": "杨波",
+      "from_makeup": "regular",
+      "to_slot": 3,
+      "to_play": "打渔杀家",
+      "to_role": "萧恩",
+      "to_makeup": "regular",
+      "gap_minutes": 24,
+      "required_minutes": 15
+    },
+    {
+      "actor_id": "B01",
+      "actor_name": "张铁山",
+      "from_slot": 1,
+      "from_play": "二进宫",
+      "from_role": "徐延昭",
+      "from_makeup": "face",
+      "to_slot": 5,
+      "to_play": "霸王别姬",
+      "to_role": "项羽",
+      "to_makeup": "face",
+      "gap_minutes": 100,
+      "required_minutes": 37
+    },
+    {
+      "actor_id": "C02",
+      "actor_name": "许艳秋",
+      "from_slot": 1,
+      "from_play": "二进宫",
+      "from_role": "李艳妃",
+      "from_makeup": "heavy",
+      "to_slot": 5,
+      "to_play": "霸王别姬",
+      "to_role": "虞姬",
+      "to_makeup": "heavy",
+      "gap_minutes": 100,
+      "required_minutes": 26
+    },
+    {
+      "actor_id": "H02",
+      "actor_name": "马德福",
+      "from_slot": 1,
+      "from_play": "二进宫",
+      "from_role": "太监",
+      "from_makeup": "light",
+      "to_slot": 3,
+      "to_play": "打渔杀家",
+      "to_role": "丁员外",
+      "to_makeup": "light",
+      "gap_minutes": 24,
+      "required_minutes": 9
+    },
+    {
+      "actor_id": "C01",
+      "actor_name": "沈玉娥",
+      "from_slot": 3,
+      "from_play": "打渔杀家",
+      "from_role": "萧桂英",
+      "from_makeup": "heavy",
+      "to_slot": 4,
+      "to_play": "四郎探母·坐宫",
+      "to_role": "铁镜公主",
+      "to_makeup": "heavy",
+      "gap_minutes": 26,
+      "required_minutes": 26
+    }
+  ],
+  "violations": [],
+  "cuts": [
+    {
+      "play_id": "zhameian",
+      "name": "铡美案",
+      "reason": "砍《铡美案》(中场第1出): 匹配分 63、时长 27 分钟、与同台 4 出同为唱功戏",
+      "detail": "当前整台 186 分钟(含换装缓冲 15 分钟), 预算 180 分钟; 砍此出后重排并重新核算换装"
+    }
+  ],
+  "ok": true
+}
